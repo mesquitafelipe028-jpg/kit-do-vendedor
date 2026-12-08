@@ -283,36 +283,20 @@
       .foryou .transition { text-align: center; max-width: 720px; margin: 36px auto 0; font-size: 1.18rem; color: #dbe6f2; line-height: 1.55; }
       .foryou .transition strong { color: #fff; }
 
-      /* ---------- Depoimentos (exemplos) ---------- */
-      .testimonials { background: #fff; }
-      .testimonials h2 { text-align: center; font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0 0 10px; }
-      .testimonials .t-sub { text-align: center; color: var(--ink-soft); margin: 0 auto 14px; max-width: 560px; }
-      .t-disclaimer {
-        max-width: 720px; margin: 0 auto 30px; text-align: center;
-        background: var(--gold-soft); border: 1.5px dashed var(--gold); border-radius: 12px;
-        padding: 10px 18px; font-size: 0.88rem; font-weight: 700; color: #6d5510;
-      }
-      .t-grid { display: grid; gap: 18px; max-width: 980px; margin: 0 auto; }
-      @media (min-width: 820px) { .t-grid { grid-template-columns: repeat(3, 1fr); } }
-      .t-card {
+      /* ---------- Casos de uso ---------- */
+      .usecases { background: #fff; }
+      .usecases h2 { text-align: center; font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0 0 10px; }
+      .usecases .uc-sub { text-align: center; color: var(--ink-soft); margin: 0 auto 30px; max-width: 600px; }
+      .uc-grid { display: grid; gap: 18px; max-width: 980px; margin: 0 auto; }
+      @media (min-width: 820px) { .uc-grid { grid-template-columns: repeat(3, 1fr); } }
+      .uc-card {
         background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
-        padding: 24px; display: flex; flex-direction: column; gap: 14px; position: relative;
+        padding: 26px 24px; display: flex; flex-direction: column; gap: 12px;
       }
-      .t-card .t-example {
-        align-self: flex-start; background: var(--navy); color: #fff;
-        font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
-        padding: 4px 10px; border-radius: 999px;
-      }
-      .t-card blockquote { margin: 0; font-size: 0.99rem; line-height: 1.55; color: var(--ink); }
-      .t-card .t-who { display: flex; align-items: center; gap: 12px; margin-top: auto; }
-      .t-card .t-avatar {
-        width: 46px; height: 46px; border-radius: 50%; flex: 0 0 auto;
-        background: var(--navy); color: #fff; border: 2px solid var(--orange);
-        display: flex; align-items: center; justify-content: center;
-        font-weight: 800; font-size: 0.95rem;
-      }
-      .t-card .t-who .t-name { font-weight: 800; font-size: 0.95rem; margin: 0; line-height: 1.3; }
-      .t-card .t-who .t-role { color: var(--ink-soft); font-size: 0.84rem; margin: 0; line-height: 1.3; }
+      .uc-card h3 { margin: 0; font-size: 1.12rem; line-height: 1.35; }
+      .uc-card > p { margin: 0; color: var(--ink-soft); font-size: 0.97rem; line-height: 1.55; }
+      .uc-card ul { margin: 2px 0 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+      .uc-card li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.95rem; line-height: 1.5; }
 
       /* ---------- Autor: foto ---------- */
       .author-photo { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; border: 3px solid var(--orange); margin: 0 auto; display: block; box-shadow: var(--shadow-sm); }
@@ -768,45 +752,38 @@
       </div>
     </section>
 
-    <!-- ============ 6B. DEPOIMENTOS (EXEMPLOS ILUSTRATIVOS) ============ -->
-    <section class="testimonials">
+    <!-- ============ 6B. CASOS DE USO ============ -->
+    <section class="usecases">
       <div class="wrap">
-        <h2>Como vendedores de áreas diferentes usariam o kit</h2>
-        <p class="t-sub">Três perfis, três rotinas de venda — o mesmo problema: lead esquecido e follow-up atrasado.</p>
-        <p class="t-disclaimer">Exemplos ilustrativos — substitua por depoimentos reais de clientes</p>
-        <div class="t-grid">
-          <article class="t-card">
-            <span class="t-example">Exemplo ilustrativo</span>
-            <blockquote>“Eu anotava retorno em papel e perdia lead no meio das visitas. Com o CRM e o alerta de atrasado, abro a planilha de manhã e já sei quem chamar primeiro.”</blockquote>
-            <div class="t-who">
-              <span class="t-avatar" aria-hidden="true">MR</span>
-              <div>
-                <p class="t-name">Marcos R.</p>
-                <p class="t-role">Corretor de imóveis</p>
-              </div>
-            </div>
+        <h2>Como o kit entra na sua rotina</h2>
+        <p class="uc-sub">O kit foi montado para a rotina real de quem vende e atende pelo WhatsApp. Veja como ele se encaixa em três áreas diferentes:</p>
+        <div class="uc-grid">
+          <article class="uc-card">
+            <h3>Corretor de imóveis</h3>
+            <p>Entre visitas, propostas e documentação, o retorno é o que mais escapa. O kit organiza essa rotina em um lugar só:</p>
+            <ul>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>CRM com <strong>data de retorno</strong> e <strong>alerta de lead atrasado</strong>, para abrir o dia sabendo quem chamar primeiro.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Scripts prontos para <strong>pedir documentos</strong> e explicar a simulação sem travar.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Textos de <strong>retomada de conversa</strong> para o lead que parou de responder.</span></li>
+            </ul>
           </article>
-          <article class="t-card">
-            <span class="t-example">Exemplo ilustrativo</span>
-            <blockquote>“Cliente de carro some no WhatsApp e eu travava no que responder. Os textos prontos e a cadência de follow-up deixaram a retomada simples: copio, adapto e envio.”</blockquote>
-            <div class="t-who">
-              <span class="t-avatar" aria-hidden="true">RT</span>
-              <div>
-                <p class="t-name">Rafael T.</p>
-                <p class="t-role">Vendedor de carros</p>
-              </div>
-            </div>
+          <article class="uc-card">
+            <h3>Vendedor de carros</h3>
+            <p>Quem some no WhatsApp depois da primeira conversa costuma fechar com quem retornou primeiro. O kit mantém o contato vivo:</p>
+            <ul>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Cadência de follow-up</strong> no WhatsApp, do D0 ao D60, com uma mensagem pronta para cada etapa.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Respostas para objeções</strong> — preço, troca, “vou pensar” — para não deixar o cliente esfriar.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Calculadora de desconto para ver o impacto na comissão <strong>antes</strong> de negociar.</span></li>
+            </ul>
           </article>
-          <article class="t-card">
-            <span class="t-example">Exemplo ilustrativo</span>
-            <blockquote>“Atendo estética e plano de saúde ao mesmo tempo e misturava tudo. Separar leads, retornos e o financeiro num lugar só acabou com a sensação de estar sempre devendo retorno pra alguém.”</blockquote>
-            <div class="t-who">
-              <span class="t-avatar" aria-hidden="true">CS</span>
-              <div>
-                <p class="t-name">Camila S.</p>
-                <p class="t-role">Consultora de estética e plano de saúde</p>
-              </div>
-            </div>
+          <article class="uc-card">
+            <h3>Consultora de estética e plano de saúde</h3>
+            <p>Atender duas frentes ao mesmo tempo mistura contatos, retornos e contas. O kit separa tudo sem complicar:</p>
+            <ul>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Leads e retornos</strong> de cada área registrados num lugar só, com próximo passo claro.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Financeiro separado</strong>: entradas, despesas, reserva e pró-labore sem misturar com as contas da casa.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Calendário de conteúdo de 30 dias e pós-venda programado para gerar <strong>indicações</strong>.</span></li>
+            </ul>
           </article>
         </div>
       </div>
