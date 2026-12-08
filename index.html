@@ -1,0 +1,1021 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>Kit do Vendedor — 5 micro packs por R$ 27</title>
+    <meta name="description" content="14 ferramentas em planilhas e modelos prontos para organizar captação, leads, WhatsApp, meta, dinheiro e contratos. Para corretores e qualquer vendedor. R$ 27, pagamento único, acesso vitalício." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --bg-soft: #eaf0f7;
+        --cream: #fdfaf2;
+        --navy: #0a1a2e;
+        --navy-2: #0e2440;
+        --surface: #ffffff;
+        --ink: #12233a;
+        --ink-soft: #4d5f76;
+        --line: #dde5ee;
+        --orange: #f26a1b;
+        --orange-dark: #d9550d;
+        --orange-soft: #fff1e6;
+        --green: #1db954;
+        --green-dark: #159a43;
+        --green-ink: #0d7a34;
+        --gold: #c9a227;
+        --gold-soft: #f7ecc8;
+        --shadow: 0 14px 34px rgba(10, 26, 46, 0.10);
+        --shadow-sm: 0 6px 18px rgba(10, 26, 46, 0.08);
+        --radius: 20px;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 1.0625rem;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+      h1, h2, h3 { font-weight: 800; letter-spacing: -0.01em; }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 20px; }
+      .narrow { max-width: 760px; margin: 0 auto; }
+      section { padding: 64px 0; }
+      .orange { color: var(--orange); }
+      .check-ic { flex: 0 0 auto; margin-top: 4px; color: var(--green-ink); }
+
+      /* ---------- Botões ---------- */
+      .btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+        background: var(--green); color: #fff;
+        font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em;
+        font-size: 1.02rem; text-decoration: none;
+        padding: 16px 34px; min-height: 56px;
+        border-radius: 999px; border: none; cursor: pointer;
+        box-shadow: 0 10px 24px rgba(29, 185, 84, 0.35);
+        transition: background 0.15s ease, transform 0.15s ease;
+        text-align: center;
+      }
+      .btn:hover { background: var(--green-dark); }
+      .btn:active { transform: scale(0.99); }
+      .btn.wide { width: 100%; }
+
+      /* ---------- Faixa oferta ---------- */
+      .offer-strip {
+        background: var(--navy); color: #fff; text-align: center;
+        font-weight: 700; font-size: 0.95rem; padding: 10px 16px;
+      }
+      .offer-strip .tag { color: var(--orange); text-transform: uppercase; letter-spacing: 0.05em; }
+      .offer-strip s { color: #8fa3ba; }
+      .offer-strip .price { color: var(--green); }
+
+      /* ---------- Hero ---------- */
+      .hero { background: linear-gradient(180deg, #eef3f9 0%, var(--bg) 100%); padding: 54px 0 0; text-align: center; overflow: hidden; }
+      .hero .badge {
+        display: inline-block; background: var(--orange-soft); color: var(--orange-dark);
+        border: 1.5px solid var(--orange); border-radius: 999px;
+        padding: 6px 18px; font-size: 0.85rem; font-weight: 800;
+        letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 22px;
+      }
+      .hero h1 { font-size: clamp(1.9rem, 5.4vw, 3.1rem); line-height: 1.18; margin: 0 auto 18px; max-width: 820px; }
+      .hero .sub { max-width: 640px; margin: 0 auto 30px; color: var(--ink-soft); font-size: 1.13rem; }
+      .hero .price-note { margin: 16px auto 0; font-size: 0.98rem; color: var(--ink-soft); max-width: 560px; }
+      .hero .price-note s { color: #93a5ba; }
+      .hero .price-note strong { color: var(--green-ink); font-size: 1.12rem; }
+
+      /* Mockup hero */
+      .hero-mock { position: relative; max-width: 880px; margin: 44px auto 0; padding: 0 8px; }
+      .laptop {
+        position: relative; z-index: 2;
+        background: #101c2e; border-radius: 16px 16px 0 0; padding: 12px 12px 0;
+        box-shadow: var(--shadow); max-width: 600px; margin: 0 auto;
+      }
+      .laptop .screen { background: #fff; border-radius: 8px 8px 0 0; overflow: hidden; text-align: left; }
+      .screen-bar { background: var(--navy); color: #fff; padding: 8px 14px; font-size: 0.72rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; }
+      .screen-bar .dot { color: var(--orange); }
+      .screen-body { padding: 14px 16px 18px; }
+      .screen-body .greet { font-weight: 800; font-size: 0.98rem; margin: 0 0 4px; }
+      .screen-body .greet-sub { font-size: 0.78rem; color: var(--ink-soft); margin: 0 0 12px; }
+      .mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+      .mini-stat { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+      .mini-stat small { display: block; font-size: 0.66rem; color: var(--ink-soft); text-transform: uppercase; letter-spacing: 0.04em; }
+      .mini-stat strong { font-size: 1.05rem; }
+      .mini-stat .alert { color: var(--orange-dark); font-size: 0.68rem; font-weight: 700; display: block; }
+      .sheet-rows { display: grid; gap: 6px; }
+      .sheet-row { display: flex; justify-content: space-between; gap: 10px; background: var(--bg); border-radius: 8px; padding: 7px 10px; font-size: 0.76rem; }
+      .sheet-row .st { font-weight: 700; color: var(--green-ink); white-space: nowrap; }
+      .sheet-row .st.late { color: var(--orange-dark); }
+      .device {
+        position: absolute; bottom: 0; z-index: 3;
+        background: #101c2e; border-radius: 14px; padding: 8px;
+        box-shadow: var(--shadow); text-align: left;
+      }
+      .device .d-screen { background: #fff; border-radius: 8px; padding: 10px; height: 100%; }
+      .device h4 { margin: 0 0 6px; font-size: 0.72rem; }
+      .device p { margin: 0 0 5px; font-size: 0.66rem; color: var(--ink-soft); line-height: 1.45; }
+      .device .pill { display: inline-block; background: var(--orange); color: #fff; font-size: 0.62rem; font-weight: 800; border-radius: 6px; padding: 3px 8px; }
+      .device.tablet { left: 0; width: 190px; height: 210px; }
+      .device.phone { right: 0; width: 150px; height: 250px; }
+      @media (max-width: 760px) { .device.tablet, .device.phone { display: none; } }
+      .float-card {
+        position: absolute; z-index: 4; background: #fff;
+        border: 2px solid var(--orange); border-radius: 12px;
+        box-shadow: var(--shadow-sm); padding: 8px 12px;
+        font-size: 0.78rem; font-weight: 700; text-align: left; line-height: 1.35;
+      }
+      .float-card small { display: block; color: var(--ink-soft); font-weight: 600; font-size: 0.7rem; }
+      .float-card .big { font-size: 1.15rem; font-weight: 800; }
+      .fc-1 { left: 2%; top: 6%; }
+      .fc-2 { right: 2%; top: 2%; }
+      .fc-3 { right: 4%; bottom: 26%; }
+      @media (max-width: 760px) { .fc-3 { display: none; } .fc-1 { left: 0; } .fc-2 { right: 0; } }
+
+      /* ---------- Ondas ---------- */
+      .wave { display: block; width: 100%; height: 42px; margin-bottom: -1px; }
+      .wave-wrap { line-height: 0; }
+
+      /* ---------- Dor ---------- */
+      .pain { background: #fff; text-align: center; }
+      .pain h2 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.35; margin: 0 0 14px; font-weight: 700; }
+      .pain p { color: var(--ink-soft); margin: 0 0 14px; font-size: 1.08rem; }
+      .pain .lead-in { font-weight: 700; color: var(--ink); margin-top: 28px; }
+      .bubbles { display: grid; gap: 14px; margin: 26px auto 8px; max-width: 720px; text-align: left; }
+      @media (min-width: 640px) { .bubbles { grid-template-columns: 1fr 1fr; } }
+      .bubble {
+        border-radius: 16px; padding: 16px 18px; font-weight: 700; font-size: 1rem; line-height: 1.45;
+        box-shadow: var(--shadow-sm); display: flex; gap: 12px; align-items: flex-start;
+        background: var(--bg); border: 1px solid var(--line);
+      }
+      .bubble svg { flex: 0 0 auto; margin-top: 3px; }
+      .bubble.navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+      .bubble.navy svg { color: var(--orange); }
+      .bubble.orange { background: var(--orange); color: #fff; border-color: var(--orange); }
+      .bubble.orange svg { color: #fff; }
+      .bubble small { display: block; font-weight: 600; opacity: 0.75; font-size: 0.82rem; margin-top: 2px; }
+      .turn {
+        margin: 30px auto 0; max-width: 680px;
+        background: var(--orange-soft); border: 2px solid var(--orange); border-radius: 16px;
+        padding: 20px 24px; font-size: 1.15rem; font-weight: 800; line-height: 1.5;
+      }
+
+      /* ---------- Ponte ---------- */
+      .bridge { background: var(--navy); color: #fff; text-align: center; padding: 56px 0; }
+      .bridge h2 { font-size: clamp(1.6rem, 4.5vw, 2.4rem); margin: 0 0 12px; text-transform: uppercase; letter-spacing: 0.01em; }
+      .bridge p { color: #b9c9dc; margin: 0 auto; max-width: 640px; font-size: 1.1rem; }
+
+      /* ---------- Módulos ---------- */
+      .modules { padding: 0; }
+      .module { padding: 54px 0; }
+      .module.alt { background: var(--bg-soft); }
+      .module-card {
+        background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+        padding: 34px; display: grid; gap: 30px; align-items: center;
+      }
+      @media (min-width: 820px) {
+        .module-card { grid-template-columns: 1fr 1fr; padding: 44px; }
+        .module.flip .module-text { order: 2; }
+        .module.flip .module-mock { order: 1; }
+      }
+      .module-text h3 { font-size: clamp(1.3rem, 3.4vw, 1.7rem); margin: 0 0 12px; text-transform: uppercase; line-height: 1.3; }
+      .module-text > p { color: var(--ink-soft); margin: 0 0 16px; }
+      .module-text ul { margin: 0 0 20px; padding: 0; list-style: none; display: grid; gap: 9px; }
+      .module-text li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.99rem; }
+      .module-foot { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+      .ref-price { color: var(--ink-soft); font-size: 0.95rem; }
+      .ref-price s { font-weight: 700; }
+      .badge-included {
+        background: var(--navy); color: #fff; font-size: 0.78rem; font-weight: 800;
+        letter-spacing: 0.05em; text-transform: uppercase;
+        padding: 6px 13px; border-radius: 999px; white-space: nowrap;
+      }
+      .badge-included.gold { background: var(--gold); color: #2a2002; }
+      /* Mock de planilha */
+      .mock {
+        background: var(--bg); border: 1px solid var(--line); border-radius: 16px;
+        padding: 18px; position: relative;
+      }
+      .mock .mock-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+      .mock .mock-title { font-weight: 800; font-size: 0.95rem; }
+      .mock .mock-tag { background: var(--orange); color: #fff; font-size: 0.68rem; font-weight: 800; border-radius: 999px; padding: 3px 10px; text-transform: uppercase; }
+      .mock table { width: 100%; border-collapse: collapse; font-size: 0.8rem; background: #fff; border-radius: 10px; overflow: hidden; }
+      .mock th { background: var(--navy); color: #fff; text-align: left; padding: 7px 9px; font-size: 0.72rem; }
+      .mock td { padding: 7px 9px; border-top: 1px solid var(--line); color: var(--ink-soft); }
+      .mock td b { color: var(--ink); }
+      .mock .hl { background: #fdf3d7; }
+      .mock .chip { display: inline-block; font-size: 0.68rem; font-weight: 800; border-radius: 999px; padding: 2px 8px; }
+      .chip.green { background: #dcf5e5; color: var(--green-ink); }
+      .chip.orange { background: var(--orange-soft); color: var(--orange-dark); }
+      .mock .wa-msg { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 10px; padding: 10px 12px; font-size: 0.83rem; margin-bottom: 8px; color: var(--ink-soft); }
+      .mock .wa-msg b { color: var(--ink); display: block; font-size: 0.78rem; margin-bottom: 2px; }
+      .mock .doc {
+        background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 16px;
+        text-align: center;
+      }
+      .mock .doc .logo-slot {
+        border: 2px dashed var(--gold); color: #8a6d1f; border-radius: 8px;
+        font-size: 0.72rem; font-weight: 800; letter-spacing: 0.06em;
+        padding: 10px; margin-bottom: 12px; text-transform: uppercase;
+      }
+      .mock .doc .doc-line { height: 8px; background: var(--bg-soft); border-radius: 4px; margin: 0 auto 8px; }
+      .mock .doc .doc-title { font-weight: 800; font-size: 0.9rem; margin-bottom: 10px; }
+
+      /* ---------- Bônus ---------- */
+      .bonus-sec { background: var(--cream); }
+      .bonus-head { text-align: center; max-width: 640px; margin: 0 auto 30px; }
+      .bonus-head .mini { color: #1d5fa8; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.95rem; margin: 0 0 8px; }
+      .bonus-head h2 { font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0; line-height: 1.3; }
+      .bonus-card {
+        background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+        padding: 34px; display: grid; gap: 26px; align-items: center; position: relative;
+      }
+      @media (min-width: 820px) { .bonus-card { grid-template-columns: 1.2fr 1fr; padding: 44px; } }
+      .bonus-seal {
+        position: absolute; top: -18px; right: 26px;
+        background: linear-gradient(160deg, #e5c558, var(--gold));
+        color: #2a2002; font-weight: 800; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.04em;
+        padding: 9px 18px; border-radius: 999px; box-shadow: var(--shadow-sm);
+        border: 2px solid #fff;
+      }
+      .bonus-card h3 { font-size: 1.45rem; margin: 0 0 10px; text-transform: uppercase; }
+      .bonus-card p { color: var(--ink-soft); margin: 0 0 12px; }
+      .bonus-card ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
+      .bonus-card li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.99rem; }
+
+      /* ---------- Para você ---------- */
+      .foryou { background: var(--navy); color: #fff; }
+      .foryou h2 { text-align: center; font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0 0 30px; }
+      .foryou-card {
+        background: #fff; color: var(--ink); border-radius: var(--radius);
+        box-shadow: 0 24px 50px rgba(0,0,0,0.3); padding: 34px;
+        display: grid; gap: 26px; align-items: center; max-width: 920px; margin: 0 auto;
+      }
+      @media (min-width: 820px) { .foryou-card { grid-template-columns: 0.9fr 1.1fr; padding: 42px; } }
+      .avatar-panel {
+        background: var(--bg); border-radius: 16px; padding: 26px; text-align: center;
+      }
+      .avatar-panel .monogram {
+        width: 92px; height: 92px; border-radius: 50%; margin: 0 auto 14px;
+        background: var(--navy); color: #fff; border: 3px solid var(--orange);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 1.9rem; font-weight: 800;
+      }
+      .avatar-panel .role { font-weight: 800; font-size: 1.05rem; margin: 0 0 4px; }
+      .avatar-panel .role-sub { color: var(--ink-soft); font-size: 0.9rem; margin: 0; }
+      .mini-tags { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 14px; }
+      .mini-tags span { background: #fff; border: 1.5px solid var(--orange); color: var(--orange-dark); font-size: 0.74rem; font-weight: 800; border-radius: 999px; padding: 4px 11px; }
+      .check-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 14px; }
+      .check-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 1rem; }
+      .check-box {
+        flex: 0 0 auto; width: 24px; height: 24px; border-radius: 6px; margin-top: 2px;
+        background: var(--green); color: #fff; display: flex; align-items: center; justify-content: center;
+      }
+      .foryou .transition { text-align: center; max-width: 720px; margin: 36px auto 0; font-size: 1.18rem; color: #dbe6f2; line-height: 1.55; }
+      .foryou .transition strong { color: #fff; }
+
+      /* ---------- Depoimentos (exemplos) ---------- */
+      .testimonials { background: #fff; }
+      .testimonials h2 { text-align: center; font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0 0 10px; }
+      .testimonials .t-sub { text-align: center; color: var(--ink-soft); margin: 0 auto 14px; max-width: 560px; }
+      .t-disclaimer {
+        max-width: 720px; margin: 0 auto 30px; text-align: center;
+        background: var(--gold-soft); border: 1.5px dashed var(--gold); border-radius: 12px;
+        padding: 10px 18px; font-size: 0.88rem; font-weight: 700; color: #6d5510;
+      }
+      .t-grid { display: grid; gap: 18px; max-width: 980px; margin: 0 auto; }
+      @media (min-width: 820px) { .t-grid { grid-template-columns: repeat(3, 1fr); } }
+      .t-card {
+        background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius);
+        padding: 24px; display: flex; flex-direction: column; gap: 14px; position: relative;
+      }
+      .t-card .t-example {
+        align-self: flex-start; background: var(--navy); color: #fff;
+        font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase;
+        padding: 4px 10px; border-radius: 999px;
+      }
+      .t-card blockquote { margin: 0; font-size: 0.99rem; line-height: 1.55; color: var(--ink); }
+      .t-card .t-who { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+      .t-card .t-avatar {
+        width: 46px; height: 46px; border-radius: 50%; flex: 0 0 auto;
+        background: var(--navy); color: #fff; border: 2px solid var(--orange);
+        display: flex; align-items: center; justify-content: center;
+        font-weight: 800; font-size: 0.95rem;
+      }
+      .t-card .t-who .t-name { font-weight: 800; font-size: 0.95rem; margin: 0; line-height: 1.3; }
+      .t-card .t-who .t-role { color: var(--ink-soft); font-size: 0.84rem; margin: 0; line-height: 1.3; }
+
+      /* ---------- Autor: foto ---------- */
+      .author-photo { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; border: 3px solid var(--orange); margin: 0 auto; display: block; box-shadow: var(--shadow-sm); }
+
+      /* ---------- Recap ---------- */
+      .recap { background: var(--bg); }
+      .recap .recap-head { text-align: center; max-width: 620px; margin: 0 auto 28px; }
+      .recap .recap-head .mini { font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; margin: 0 0 8px; }
+      .recap .recap-head h2 { font-size: clamp(1.5rem, 4vw, 2rem); margin: 0; line-height: 1.35; }
+      .recap-card {
+        background: var(--cream); border: 1.5px solid var(--ink); border-radius: var(--radius);
+        max-width: 680px; margin: 0 auto; padding: 30px 30px 10px;
+      }
+      .recap-item { display: flex; gap: 14px; padding: 16px 0; border-bottom: 2px dotted #b9c4d2; align-items: flex-start; }
+      .recap-item:last-of-type { border-bottom: none; }
+      .recap-item .ic {
+        flex: 0 0 auto; width: 40px; height: 40px; border-radius: 10px;
+        background: #fff; border: 1px solid var(--line);
+        display: flex; align-items: center; justify-content: center; color: var(--orange-dark);
+      }
+      .recap-item p { margin: 0; color: var(--ink-soft); font-size: 0.99rem; }
+      .recap-item p b { color: var(--ink); }
+      .recap-total {
+        text-align: center; padding: 18px 0 22px; font-size: 1.05rem;
+      }
+      .recap-total s { color: #93a5ba; font-weight: 700; }
+      .recap-total strong { color: var(--green-ink); }
+
+      /* ---------- Preço ---------- */
+      .price-band { background: var(--navy); }
+      .price-card {
+        background: #fff; border-radius: 24px; box-shadow: 0 28px 60px rgba(0,0,0,0.35);
+        max-width: 920px; margin: 0 auto; padding: 36px;
+        display: grid; gap: 30px; align-items: center;
+      }
+      @media (min-width: 820px) { .price-card { grid-template-columns: 1fr 1.15fr; padding: 46px; } }
+      .price-mock .mock { background: var(--bg); }
+      .price-info { text-align: center; }
+      @media (min-width: 820px) { .price-info { text-align: left; } }
+      .price-info .offer-tag {
+        display: inline-block; background: var(--orange); color: #fff;
+        font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.82rem;
+        padding: 6px 16px; border-radius: 999px; margin-bottom: 14px;
+      }
+      .price-info .from { color: var(--ink-soft); margin: 0; font-size: 1rem; }
+      .price-info .from s { font-weight: 700; }
+      .price-info .today { margin: 2px 0 0; font-weight: 700; font-size: 1.05rem; }
+      .big-price { color: var(--green-ink); font-size: clamp(4rem, 10vw, 5.4rem); font-weight: 800; line-height: 1.05; margin: 4px 0 6px; }
+      .big-price small { font-size: 0.42em; vertical-align: top; font-weight: 800; }
+      .price-info .terms { color: var(--ink-soft); margin: 0 0 20px; font-size: 0.99rem; }
+      .price-info .terms strong { color: var(--ink); }
+      .seals { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; justify-content: center; }
+      @media (min-width: 820px) { .seals { justify-content: flex-start; } }
+      .seals span {
+        border: 1.5px solid var(--line); border-radius: 999px; padding: 5px 13px;
+        font-size: 0.8rem; font-weight: 700; color: var(--ink-soft); background: var(--bg);
+      }
+      .price-lines { text-align: left; display: grid; gap: 6px; margin: 0 0 16px; font-size: 0.92rem; }
+      .price-lines .row { display: flex; justify-content: space-between; gap: 14px; }
+      .price-lines .row span:last-child { color: var(--ink-soft); white-space: nowrap; }
+      .price-lines .row.total { border-top: 1px solid var(--line); padding-top: 8px; font-weight: 700; }
+
+      /* ---------- Duas opções ---------- */
+      .options { background: var(--navy); padding-top: 0; }
+      .options h2 { color: #fff; text-align: center; font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0 0 30px; }
+      .options-grid { display: grid; gap: 20px; max-width: 920px; margin: 0 auto; }
+      @media (min-width: 760px) { .options-grid { grid-template-columns: 1fr 1fr; } }
+      .option-card { border-radius: var(--radius); padding: 30px; }
+      .option-card.bad { background: var(--navy-2); color: #c6d3e2; border: 1.5px solid #27405e; }
+      .option-card.good { background: #fff; color: var(--ink); border: 2.5px solid var(--green); box-shadow: var(--shadow); }
+      .option-card h3 { margin: 0 0 14px; font-size: 1.3rem; line-height: 1.35; }
+      .option-card.bad h3 { color: #fff; }
+      .option-card ul { margin: 0 0 20px; padding: 0; list-style: none; display: grid; gap: 10px; }
+      .option-card li { display: flex; gap: 10px; align-items: flex-start; font-size: 0.98rem; }
+      .option-card li svg { flex: 0 0 auto; margin-top: 5px; }
+      .option-card.bad li svg { color: #e0654f; }
+      .option-card.good li svg { color: var(--green-ink); }
+      .option-card .verdict { font-weight: 800; font-size: 1.05rem; margin: 0; }
+      .option-card.bad .verdict { color: #f0a08e; }
+      .option-card.good .verdict { color: var(--green-ink); margin-bottom: 18px; }
+
+      /* ---------- Autor ---------- */
+      .author { background: var(--navy-2); color: #fff; }
+      .author-card { display: grid; gap: 26px; align-items: center; max-width: 860px; margin: 0 auto; text-align: center; }
+      @media (min-width: 760px) { .author-card { grid-template-columns: auto 1fr; text-align: left; } }
+      .author .monogram {
+        width: 130px; height: 130px; border-radius: 50%; margin: 0 auto;
+        background: var(--navy); border: 3px solid var(--orange);
+        display: flex; align-items: center; justify-content: center;
+        font-size: 2.6rem; font-weight: 800; color: #fff;
+      }
+      .author h2 { margin: 0 0 4px; font-size: 1.7rem; }
+      .author .who { color: var(--orange); font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.85rem; margin: 0 0 12px; }
+      .author p { color: #c6d3e2; margin: 0 0 10px; max-width: 560px; }
+      @media (max-width: 759px) { .author p { margin-left: auto; margin-right: auto; } }
+
+      /* ---------- FAQ ---------- */
+      .faq-sec { background: var(--navy); }
+      .faq-sec h2 { color: #fff; text-align: center; font-size: clamp(1.6rem, 4.5vw, 2.2rem); margin: 0 0 8px; }
+      .faq-sec .faq-sub { color: #b9c9dc; text-align: center; margin: 0 auto 30px; max-width: 520px; }
+      .faq { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+      details { background: #fff; border-radius: 14px; box-shadow: var(--shadow-sm); overflow: hidden; }
+      summary {
+        cursor: pointer; font-weight: 800; font-size: 1.02rem; color: var(--ink);
+        padding: 16px 20px; min-height: 52px;
+        display: flex; align-items: center; gap: 14px; list-style: none;
+      }
+      summary::-webkit-details-marker { display: none; }
+      summary .num {
+        flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%;
+        background: var(--orange); color: #fff; font-size: 0.9rem;
+        display: flex; align-items: center; justify-content: center;
+      }
+      summary .q { flex: 1; }
+      summary::after { content: "+"; font-size: 1.5rem; color: var(--orange); font-weight: 400; line-height: 1; }
+      details[open ] summary::after { content: "–"; }
+      details p { margin: 0; padding: 0 20px 18px 64px; color: var(--ink-soft); font-size: 0.99rem; }
+      @media (max-width: 480px) { details p { padding-left: 20px; } }
+
+      /* ---------- Rodapé ---------- */
+      footer { background: var(--navy); color: #8fa3ba; padding: 10px 0 120px; text-align: center; font-size: 0.9rem; }
+      footer .brand { color: #fff; font-weight: 800; font-size: 1.05rem; margin: 0 0 8px; }
+      footer .disc { max-width: 640px; margin: 0 auto 10px; }
+      footer p { margin: 0 0 6px; }
+
+      /* ---------- Sticky CTA ---------- */
+      .sticky-cta {
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+        background: var(--navy); color: #fff;
+        border-top: 3px solid var(--orange);
+        padding: 10px 16px calc(10px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        display: flex; align-items: center; justify-content: space-between; gap: 14px;
+        transform: translateY(110%); transition: transform 0.25s ease;
+      }
+      .sticky-cta.show { transform: none; }
+      @media (prefers-reduced-motion: reduce) { .sticky-cta { transition: none; } html { scroll-behavior: auto; } }
+      .sticky-cta .txt { line-height: 1.25; }
+      .sticky-cta .txt small { display: block; color: #b9c9dc; font-size: 0.78rem; }
+      .sticky-cta .txt strong { font-size: 1.35rem; color: var(--green); }
+      .sticky-cta .txt s { color: #8fa3ba; font-size: 0.9rem; margin-right: 6px; }
+      .sticky-cta .btn { padding: 12px 22px; font-size: 0.95rem; min-height: 48px; box-shadow: none; white-space: nowrap; }
+      @media (max-width: 420px) { .sticky-cta .txt small { display: none; } .sticky-cta .btn { font-size: 0.88rem; padding: 12px 14px; } }
+    </style>
+  </head>
+  <body>
+
+    <!-- ============ FAIXA OFERTA ============ -->
+    <div class="offer-strip"><span class="tag">Oferta especial</span> — de <s>R$ 173</s> por apenas <span class="price">R$ 27</span> · Pagamento único · Acesso vitalício</div>
+
+    <!-- ============ 1. HERO ============ -->
+    <header class="hero">
+      <div class="wrap">
+        <span class="badge">Kit do Vendedor · Oferta especial</span>
+        <h1>Tire da cabeça tudo o que você precisa lembrar e <span class="orange">recupere as vendas que hoje escapam no esquecimento.</span></h1>
+        <p class="sub">5 micro packs com 14 ferramentas prontas — CRM de leads, <strong>81 textos de WhatsApp</strong>, meta reversa, controle do seu dinheiro e contratos com a sua logo. Sem mensalidade, sem login: você baixa e usa.</p>
+        <a class="btn" href="#comprar">Quero meu kit agora</a>
+        <p class="price-note">Valor de referência total: <s>R$ 173</s> — hoje por <strong>R$ 27</strong>, pagamento único e <strong>acesso vitalício</strong>. Economia de R$ 146 nesta oferta especial.</p>
+
+        <!-- Mockup composto em CSS -->
+        <div class="hero-mock" aria-hidden="true">
+          <div class="float-card fc-1"><small>Textos prontos</small><span class="big">81</span> textos de WhatsApp</div>
+          <div class="float-card fc-2"><small>Retornos para hoje</small><span class="big">03</span> · ação do dia</div>
+          <div class="float-card fc-3">Contrato com <span class="orange">sua logo</span><small>Word editável incluído</small></div>
+
+          <div class="device tablet">
+            <div class="d-screen">
+              <h4>Meta reversa</h4>
+              <p>Quanto quer ganhar no mês?</p>
+              <p><b>R$ 8.000</b> de comissão</p>
+              <p>Abordagens por dia: <b>12</b></p>
+              <p>Propostas por semana: <b>5</b></p>
+              <span class="pill">Meta do mês: 82%</span>
+            </div>
+          </div>
+
+          <div class="laptop">
+            <div class="screen">
+              <div class="screen-bar"><span><span class="dot">●</span> Kit do Vendedor — CRM</span><span>Hoje</span></div>
+              <div class="screen-body">
+                <p class="greet">Seu dia de vendas, organizado.</p>
+                <p class="greet-sub">Você tem retornos para movimentar hoje.</p>
+                <div class="mini-stats">
+                  <div class="mini-stat"><small>Leads ativos</small><strong>12</strong></div>
+                  <div class="mini-stat"><small>Retornos hoje</small><strong>03</strong><span class="alert">1 atrasado</span></div>
+                  <div class="mini-stat"><small>Score quente</small><strong>04</strong></div>
+                </div>
+                <div class="sheet-rows">
+                  <div class="sheet-row"><span>Lead — visita agendada</span><span class="st">Retorno: hoje</span></div>
+                  <div class="sheet-row"><span>Lead — proposta enviada</span><span class="st late">Atrasado há 2 dias</span></div>
+                  <div class="sheet-row"><span>Lead — aguardando documentos</span><span class="st">Retorno: amanhã</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="device phone">
+            <div class="d-screen">
+              <h4>WhatsApp que Vende</h4>
+              <p><b>Objeção: “vou pensar”</b></p>
+              <p>Resposta pronta para copiar, adaptar e enviar — sem travar na conversa.</p>
+              <span class="pill">Copiar e enviar</span>
+              <p style="margin-top:10px;"><b>Cadência D0 → D60</b></p>
+              <p>Follow-up programado, uma mensagem para cada etapa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="wave-wrap"><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C240,58 480,6 720,22 C960,38 1200,54 1440,26 L1440,60 L0,60 Z" fill="#ffffff"/></svg></div>
+    </header>
+
+    <!-- ============ 2. DOR ============ -->
+    <section class="pain">
+      <div class="wrap narrow">
+        <h2>Você mal termina um atendimento e sua cabeça já está pensando em tudo o que precisa resolver depois.</h2>
+        <p>Um lead para retornar, uma proposta para acompanhar, uma comissão para conferir, um conteúdo para postar…</p>
+        <p>E parece que, se você não lembrar, alguma coisa vai ficar para trás.</p>
+        <p class="lead-in">Os pensamentos não param:</p>
+        <div class="bubbles">
+          <div class="bubble">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f26a1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>
+            <span>Preciso retornar aquele lead que chegou sábado…<small>…e já nem lembro em que pé ficou a conversa.</small></span>
+          </div>
+          <div class="bubble navy">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4"/></svg>
+            <span>Não posso esquecer de acompanhar a proposta de amanhã!<small>Se esfriar, o cliente fecha com outro.</small></span>
+          </div>
+          <div class="bubble orange">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><path d="M18.1 13.4A6 6 0 1 1 13.4 18.1"/></svg>
+            <span>Tenho que conferir minha comissão, mas nem sei quanto sobra de verdade…<small>Desconto, despesa e pró-labore, tudo misturado.</small></span>
+          </div>
+          <div class="bubble">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f26a1b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 20l1-5A8.4 8.4 0 1 1 21 11.5z"/></svg>
+            <span>Preciso postar conteúdo hoje e responder no WhatsApp…<small>…sem saber o que escrever em nenhum dos dois.</small></span>
+          </div>
+        </div>
+        <p style="margin-top:26px;">Mesmo depois do expediente, sua cabeça continua repassando as pendências. Porque esquecer um detalhe pode significar uma oportunidade desperdiçada — e uma comissão que vai parar no bolso de outro vendedor.</p>
+        <div class="turn">Sua cabeça não foi feita para administrar toda a sua rotina de vendas. Você não precisa lembrar de tudo: precisa ter onde encontrar tudo.</div>
+      </div>
+    </section>
+
+    <!-- ============ 3. PONTE ============ -->
+    <section class="bridge">
+      <div class="wrap">
+        <h2>Conheça o Kit do Vendedor</h2>
+        <p>Um único kit para organizar tudo o que você precisa lembrar — da captação ao contrato assinado — em planilhas e documentos prontos, separados por fundamento.</p>
+      </div>
+    </section>
+
+    <!-- ============ 4. MÓDULOS ============ -->
+    <div class="modules">
+
+      <!-- Módulo 1 -->
+      <section class="module">
+        <div class="wrap">
+          <div class="module-card">
+            <div class="module-text">
+              <h3>Captação sem Travar — nunca mais dependa só de indicação</h3>
+              <p>Rotina diária de prospecção e conteúdo planejado para você saber exatamente quem abordar e o que postar, todo dia.</p>
+              <ul>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Rotina de prospecção diária</strong> — lista de contatos do dia com status.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Calendário de conteúdo de 30 dias</strong> — o que postar, dia a dia, sem travar.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Pós-venda e indicações</strong> — retorno em 30 e 90 dias e o momento certo de pedir indicação.</span></li>
+              </ul>
+              <div class="module-foot"><span class="ref-price">Valor de referência: <s>R$ 29</s></span><span class="badge-included">Incluído no kit</span></div>
+            </div>
+            <div class="module-mock">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-head"><span class="mock-title">Prospecção — semana</span><span class="mock-tag">Rotina</span></div>
+                <table>
+                  <tr><th>Dia</th><th>Ação</th><th>Status</th></tr>
+                  <tr><td><b>Segunda</b></td><td>10 abordagens novas</td><td><span class="chip green">Feito</span></td></tr>
+                  <tr class="hl"><td><b>Terça</b></td><td>Retomar contatos antigos</td><td><span class="chip orange">Hoje</span></td></tr>
+                  <tr><td><b>Quarta</b></td><td>Postar conteúdo do calendário</td><td>Programado</td></tr>
+                  <tr><td><b>Quinta</b></td><td>Pedir indicações (pós-venda)</td><td>Programado</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Módulo 2 -->
+      <section class="module alt">
+        <div class="wrap">
+          <div class="module-card flip">
+            <div class="module-text">
+              <h3>Leads Organizados — nenhum lead esfria esquecido</h3>
+              <p>CRM simples em planilha, com data de retorno e alerta de lead atrasado, para você atacar na ordem certa.</p>
+              <ul>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>CRM com funil de vendas</strong> — etapa, próximo passo e <strong>alerta de lead atrasado</strong>.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Score do lead</strong> — quente, morno ou frio por urgência, orçamento e prazo.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Checklist de atendimento</strong> — antes, durante e depois da reunião ou visita.</span></li>
+              </ul>
+              <div class="module-foot"><span class="ref-price">Valor de referência: <s>R$ 29</s></span><span class="badge-included">Incluído no kit</span></div>
+            </div>
+            <div class="module-mock">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-head"><span class="mock-title">CRM — funil de vendas</span><span class="mock-tag">Leads</span></div>
+                <table>
+                  <tr><th>Lead</th><th>Etapa</th><th>Retorno</th></tr>
+                  <tr><td><b>Lead A</b></td><td>Visita agendada</td><td><span class="chip green">Hoje</span></td></tr>
+                  <tr class="hl"><td><b>Lead B</b></td><td>Proposta enviada</td><td><span class="chip orange">Atrasado</span></td></tr>
+                  <tr><td><b>Lead C</b></td><td>Qualificação</td><td>Amanhã</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Módulo 3 -->
+      <section class="module">
+        <div class="wrap">
+          <div class="module-card">
+            <div class="module-text">
+              <h3>WhatsApp que Vende — 81 textos prontos para copiar e enviar</h3>
+              <p>O pack com mais volume do kit: scripts, respostas para objeções e cadência completa de follow-up. Nada de travar no “o que eu respondo agora?”.</p>
+              <ul>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>38 scripts e perguntas</strong> — abertura, qualificação, agendamento, proposta, fechamento e pós-venda.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>27 respostas para objeções</strong> — “tá caro”, “vou pensar”, concorrente, medo de golpe e mais.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>16 mensagens de cadência, do D0 ao D60</strong> — o follow-up inteiro programado.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Resumo de proposta copiável</strong> — a planilha monta o texto; você cola e envia.</span></li>
+              </ul>
+              <div class="module-foot"><span class="ref-price">Valor de referência: <s>R$ 47</s></span><span class="badge-included gold">Incluído no kit</span></div>
+            </div>
+            <div class="module-mock">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-head"><span class="mock-title">Banco de mensagens</span><span class="mock-tag">81 textos</span></div>
+                <div class="wa-msg"><b>Objeção — “vou pensar”</b>Resposta pronta para manter a conversa viva sem pressionar.</div>
+                <div class="wa-msg"><b>Cadência — D+3</b>Mensagem de retomada para o lead que parou de responder.</div>
+                <div class="wa-msg"><b>Fechamento — proposta</b>Resumo com os valores montado pela planilha, pronto para colar.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Módulo 4 -->
+      <section class="module alt">
+        <div class="wrap">
+          <div class="module-card flip">
+            <div class="module-text">
+              <h3>Meta e Dinheiro no Controle — saiba quanto sobra de verdade</h3>
+              <p>Da meta do mês ao financeiro do vendedor: quanto precisa vender, quanto cada desconto custa e para onde o dinheiro vai.</p>
+              <ul>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Meta reversa</strong> — de quanto você quer ganhar para quantas abordagens por dia precisa fazer.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Calculadora de comissão e lucro</strong> — quanto sobra de verdade em cada venda.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Calculadora de desconto</strong> — veja quanto o desconto come da sua comissão antes de ceder.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Financeiro do vendedor</strong> — entradas, despesas, reserva e pró-labore separados.</span></li>
+              </ul>
+              <div class="module-foot"><span class="ref-price">Valor de referência: <s>R$ 29</s></span><span class="badge-included">Incluído no kit</span></div>
+            </div>
+            <div class="module-mock">
+              <div class="mock" aria-hidden="true">
+                <div class="mock-head"><span class="mock-title">Meta reversa</span><span class="mock-tag">Controle</span></div>
+                <table>
+                  <tr><th>Você quer</th><th>Precisa de</th></tr>
+                  <tr><td><b>R$ 8.000</b> de comissão</td><td>4 vendas no mês</td></tr>
+                  <tr class="hl"><td>4 vendas</td><td><b>12 abordagens/dia</b></td></tr>
+                  <tr><td>Desconto de 5%</td><td>Veja o impacto na comissão</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Módulo 5 -->
+      <section class="module">
+        <div class="wrap">
+          <div class="module-card">
+            <div class="module-text">
+              <h3>Contratos e Documentos — formalize com a sua marca</h3>
+              <p>8 modelos de documentos organizados por cláusula, em planilha e em Word editável com capa elegante e espaço para a sua logo.</p>
+              <ul>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>8 modelos</strong> — prestação de serviços, autorização de venda de imóvel, proposta de compra, recibo de sinal, parceria e comissionamento, registro de visita, encerramento e confidencialidade.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Checklist de documentos</strong> e <strong>8 cláusulas extras opcionais</strong>.</span></li>
+                <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Word com logo editável</strong> — sua marca no documento, pronto para imprimir.</span></li>
+              </ul>
+              <div class="module-foot"><span class="ref-price">Valor de referência: <s>R$ 39</s></span><span class="badge-included">Incluído no kit</span></div>
+            </div>
+            <div class="module-mock">
+              <div class="mock" aria-hidden="true">
+                <div class="doc">
+                  <div class="logo-slot">Sua logo aqui</div>
+                  <div class="doc-title">Autorização de Venda de Imóvel</div>
+                  <div class="doc-line" style="width:88%"></div>
+                  <div class="doc-line" style="width:96%"></div>
+                  <div class="doc-line" style="width:72%"></div>
+                  <div class="doc-line" style="width:90%"></div>
+                  <div class="doc-line" style="width:55%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ============ 5. BÔNUS INCLUÍDO ============ -->
+    <section class="bonus-sec">
+      <div class="wrap">
+        <div class="bonus-head">
+          <p class="mini">Ainda não acabou!</p>
+          <h2>Você também leva dois extras <span class="orange">incluídos no kit</span></h2>
+        </div>
+        <div class="bonus-card">
+          <span class="bonus-seal">Incluído no kit</span>
+          <div>
+            <h3>Guia “Comece aqui” + Word de contratos</h3>
+            <p>Para você não abrir o ZIP e ficar perdido: o guia mostra a ordem certa de uso, na sequência da venda — captar → organizar → conversar → controlar → formalizar.</p>
+            <ul>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Guia “Comece aqui”</strong> — por onde começar em cada pack, com exemplos preenchidos de corretor e de outra profissão.</span></li>
+              <li><svg class="check-ic" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Word dos 8 contratos</strong> — modelos montados para editar e imprimir, com capa elegante e área de logo editável.</span></li>
+            </ul>
+          </div>
+          <div class="mock" aria-hidden="true">
+            <div class="mock-head"><span class="mock-title">Comece aqui — ordem de uso</span><span class="mock-tag">Guia</span></div>
+            <table>
+              <tr><th>Passo</th><th>Pack</th></tr>
+              <tr><td><b>1</b></td><td>Captação sem Travar</td></tr>
+              <tr><td><b>2</b></td><td>Leads Organizados</td></tr>
+              <tr class="hl"><td><b>3</b></td><td>WhatsApp que Vende</td></tr>
+              <tr><td><b>4</b></td><td>Meta e Dinheiro no Controle</td></tr>
+              <tr><td><b>5</b></td><td>Contratos e Documentos</td></tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. É PARA VOCÊ ============ -->
+    <div class="wave-wrap" style="background:var(--cream);"><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C240,4 480,52 720,38 C960,24 1200,8 1440,34 L1440,60 L0,60 Z" fill="#0a1a2e"/></svg></div>
+    <section class="foryou">
+      <div class="wrap">
+        <h2>O Kit do Vendedor é para você que:</h2>
+        <div class="foryou-card">
+          <div class="avatar-panel" aria-hidden="true">
+            <div class="monogram">KV</div>
+            <p class="role">Vendedor</p>
+            <p class="role-sub">Quem vende e atende pelo WhatsApp, todos os dias.</p>
+            <div class="mini-tags"><span>Retorno de hoje</span><span>Clientes organizados</span><span>Próximo passo claro</span></div>
+          </div>
+          <ul class="check-list">
+            <li><span class="check-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Atende vários clientes ao mesmo tempo e nem sempre lembra em que etapa está cada negociação.</span></li>
+            <li><span class="check-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Já precisou procurar conversas antigas no WhatsApp para descobrir o que combinou com um cliente.</span></li>
+            <li><span class="check-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Anota retornos e propostas em lugares diferentes e vive com medo de esquecer alguma coisa.</span></li>
+            <li><span class="check-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Sabe que precisa acompanhar os clientes, mas acaba deixando oportunidades esfriarem no meio da correria.</span></li>
+            <li><span class="check-box"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><span>Quer organização prática hoje, sem pagar mensalidade de sistema nem depender de login.</span></li>
+          </ul>
+        </div>
+        <p class="transition">Se você quer parar de carregar todas as negociações na cabeça e saber exatamente <strong>quem chamar, quando retornar e qual é o próximo passo</strong> de cada cliente, este kit é para você.</p>
+      </div>
+    </section>
+
+    <!-- ============ 6B. DEPOIMENTOS (EXEMPLOS ILUSTRATIVOS) ============ -->
+    <section class="testimonials">
+      <div class="wrap">
+        <h2>Como vendedores de áreas diferentes usariam o kit</h2>
+        <p class="t-sub">Três perfis, três rotinas de venda — o mesmo problema: lead esquecido e follow-up atrasado.</p>
+        <p class="t-disclaimer">Exemplos ilustrativos — substitua por depoimentos reais de clientes</p>
+        <div class="t-grid">
+          <article class="t-card">
+            <span class="t-example">Exemplo ilustrativo</span>
+            <blockquote>“Eu anotava retorno em papel e perdia lead no meio das visitas. Com o CRM e o alerta de atrasado, abro a planilha de manhã e já sei quem chamar primeiro.”</blockquote>
+            <div class="t-who">
+              <span class="t-avatar" aria-hidden="true">MR</span>
+              <div>
+                <p class="t-name">Marcos R.</p>
+                <p class="t-role">Corretor de imóveis</p>
+              </div>
+            </div>
+          </article>
+          <article class="t-card">
+            <span class="t-example">Exemplo ilustrativo</span>
+            <blockquote>“Cliente de carro some no WhatsApp e eu travava no que responder. Os textos prontos e a cadência de follow-up deixaram a retomada simples: copio, adapto e envio.”</blockquote>
+            <div class="t-who">
+              <span class="t-avatar" aria-hidden="true">RT</span>
+              <div>
+                <p class="t-name">Rafael T.</p>
+                <p class="t-role">Vendedor de carros</p>
+              </div>
+            </div>
+          </article>
+          <article class="t-card">
+            <span class="t-example">Exemplo ilustrativo</span>
+            <blockquote>“Atendo estética e plano de saúde ao mesmo tempo e misturava tudo. Separar leads, retornos e o financeiro num lugar só acabou com a sensação de estar sempre devendo retorno pra alguém.”</blockquote>
+            <div class="t-who">
+              <span class="t-avatar" aria-hidden="true">CS</span>
+              <div>
+                <p class="t-name">Camila S.</p>
+                <p class="t-role">Consultora de estética e plano de saúde</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. RECAPITULAÇÃO ============ -->
+    <div class="wave-wrap" style="background:var(--navy);"><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C240,58 480,6 720,22 C960,38 1200,54 1440,26 L1440,60 L0,60 Z" fill="#f4f7fb"/></svg></div>
+    <section class="recap">
+      <div class="wrap">
+        <div class="recap-head">
+          <p class="mini">Recapitulando…</p>
+          <h2>Tudo o que você precisa para <span class="orange">organizar suas vendas em um único kit</span>, sem depender da memória:</h2>
+        </div>
+        <div class="recap-card">
+          <div class="recap-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+            <p><b>Captação sem Travar</b> — rotina de prospecção diária, calendário de conteúdo de 30 dias e pós-venda com indicações. <s style="color:#93a5ba;">R$ 29</s></p>
+          </div>
+          <div class="recap-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+            <p><b>Leads Organizados</b> — CRM com alerta de lead atrasado, score do lead e checklist de atendimento. <s style="color:#93a5ba;">R$ 29</s></p>
+          </div>
+          <div class="recap-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 20l1-5A8.4 8.4 0 1 1 21 11.5z"/></svg></div>
+            <p><b>WhatsApp que Vende</b> — 81 textos prontos: 38 scripts, 27 respostas para objeções e 16 mensagens de cadência do D0 ao D60. <s style="color:#93a5ba;">R$ 47</s></p>
+          </div>
+          <div class="recap-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 6.5c-.8-1.2-2.7-2-5-2-3 0-5 1.3-5 3.2 0 4.6 10 2.4 10 6.6 0 1.9-2 3.2-5 3.2-2.3 0-4.2-.8-5-2"/></svg></div>
+            <p><b>Meta e Dinheiro no Controle</b> — meta reversa, comissão e lucro, calculadora de desconto e financeiro do vendedor. <s style="color:#93a5ba;">R$ 29</s></p>
+          </div>
+          <div class="recap-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+            <p><b>Contratos e Documentos</b> — 8 modelos em planilha e Word com logo editável, checklist de documentos e cláusulas extras. <s style="color:#93a5ba;">R$ 39</s></p>
+          </div>
+          <div class="recap-item">
+            <div class="ic"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="M22 4L12 14l-3-3"/></svg></div>
+            <p><b>Guia “Comece aqui”</b> — a ordem certa de uso dos 5 packs, com exemplos preenchidos. <b>Incluído no kit.</b></p>
+          </div>
+          <p class="recap-total">Valor total de referência: <s>R$ 173</s> — na oferta especial, tudo isso por <strong>R$ 27</strong>, com acesso vitalício.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. PREÇO ============ -->
+    <div class="wave-wrap" style="background:var(--bg);"><svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0,30 C240,4 480,52 720,38 C960,24 1200,8 1440,34 L1440,60 L0,60 Z" fill="#0a1a2e"/></svg></div>
+    <section class="price-band" id="comprar">
+      <div class="wrap">
+        <div class="price-card">
+          <div class="price-mock">
+            <div class="mock" aria-hidden="true">
+              <div class="mock-head"><span class="mock-title">Kit completo — 5 packs</span><span class="mock-tag">ZIP</span></div>
+              <table>
+                <tr><th>Pack</th><th>Referência</th></tr>
+                <tr><td>1 · Captação sem Travar</td><td><s>R$ 29</s></td></tr>
+                <tr><td>2 · Leads Organizados</td><td><s>R$ 29</s></td></tr>
+                <tr class="hl"><td>3 · WhatsApp que Vende</td><td><s>R$ 47</s></td></tr>
+                <tr><td>4 · Meta e Dinheiro</td><td><s>R$ 29</s></td></tr>
+                <tr><td>5 · Contratos e Documentos</td><td><s>R$ 39</s></td></tr>
+              </table>
+            </div>
+          </div>
+          <div class="price-info">
+            <span class="offer-tag">Oferta especial</span>
+            <p class="from">Valor total de referência: <s>R$ 173</s></p>
+            <p class="today">Hoje por apenas</p>
+            <div class="big-price"><small>R$</small> 27</div>
+            <p class="terms"><strong>Pagamento único</strong> · <strong>Acesso vitalício</strong> · Sem mensalidade, sem login. Você economiza <strong>R$ 146</strong> — é menos de R$ 0,90 por dia no primeiro mês para nunca mais perder um lead por esquecimento.</p>
+            <a class="btn wide" href="#comprar">Sim, quero garantir meu kit por R$ 27</a>
+            <div class="seals"><span>Pagamento único</span><span>Acesso vitalício</span><span>Arquivos digitais (ZIP)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 9. DUAS OPÇÕES ============ -->
+    <section class="options">
+      <div class="wrap">
+        <h2>Você tem duas opções:</h2>
+        <div class="options-grid">
+          <div class="option-card bad">
+            <h3>Continuar do jeito que está</h3>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg><span>Lead esquecido numa conversa antiga do WhatsApp — fechando com outro vendedor.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg><span>Follow-up “para amanhã” que nunca chega, objeção sem resposta pronta.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg><span>Desconto no impulso e mês fechando sem saber quanto sobrou de verdade.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg><span>E quando decidir organizar, esta oferta especial já acabou — e o preço já subiu.</span></li>
+            </ul>
+            <p class="verdict">Custo: as vendas que continuam escapando.</p>
+          </div>
+          <div class="option-card good">
+            <h3>Organizar sua venda com o kit</h3>
+            <ul>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Nenhum lead esquecido:</strong> o CRM avisa quem está atrasado antes de esfriar.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Resposta na hora:</strong> 81 textos prontos para qualquer momento da conversa.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Dinheiro sob controle:</strong> meta, comissão, desconto e financeiro claros.</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Imagem profissional:</strong> contratos com a sua logo, prontos para imprimir.</span></li>
+            </ul>
+            <p class="verdict">R$ 27, pagamento único, acesso vitalício — economia de R$ 146.</p>
+            <a class="btn wide" href="#comprar">Quero meu kit agora</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. AUTOR ============ -->
+    <section class="author">
+      <div class="wrap">
+        <div class="author-card">
+          <img class="author-photo" src="data:image/jpeg;base64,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" alt="Foto de Felipe Braga de Mesquita, criador do Kit do Vendedor" width="132" height="132" />
+          <div>
+            <h2>Felipe Braga de Mesquita</h2>
+            <p class="who">Vendedor</p>
+            <p>Minha experiência em vendas é prática, do dia a dia: atendimento ao cliente, prospecção de novos contatos, follow-up pelo WhatsApp e organização da rotina comercial para nenhuma conversa importante ficar para trás.</p>
+            <p>Criei este kit a partir das ferramentas que eu mesmo uso para não perder lead nem retorno: são as planilhas e os textos que organizam a minha venda, montados para você preencher e usar hoje. Sem promessa milagrosa — organização de verdade, no seu ritmo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 11. PREÇO (REPETIÇÃO) ============ -->
+    <section class="price-band">
+      <div class="wrap">
+        <div class="price-card">
+          <div class="price-mock">
+            <div class="price-lines" aria-hidden="true">
+              <div class="row"><span>1 · Captação sem Travar</span><span><s>R$ 29</s></span></div>
+              <div class="row"><span>2 · Leads Organizados</span><span><s>R$ 29</s></span></div>
+              <div class="row"><span>3 · WhatsApp que Vende</span><span><s>R$ 47</s></span></div>
+              <div class="row"><span>4 · Meta e Dinheiro no Controle</span><span><s>R$ 29</s></span></div>
+              <div class="row"><span>5 · Contratos e Documentos</span><span><s>R$ 39</s></span></div>
+              <div class="row"><span>Guia “Comece aqui” + Word de contratos</span><span>Incluídos</span></div>
+              <div class="row total"><span>Valor total de referência</span><span><s>R$ 173</s></span></div>
+            </div>
+            <p style="margin:0; color:var(--ink-soft); font-size:0.95rem;">Um único ZIP com os 5 micro packs separados, o Word dos contratos e o guia “Comece aqui”. Baixou, abriu, preencheu só as células editáveis — as fórmulas calculam sozinhas.</p>
+          </div>
+          <div class="price-info">
+            <span class="offer-tag">Oferta especial</span>
+            <p class="today">Hoje por apenas</p>
+            <div class="big-price"><small>R$</small> 27</div>
+            <p class="terms"><strong>Pagamento único</strong> · <strong>Acesso vitalício</strong> · Sem mensalidade, sem login. Daqui a 30 dias, você vai desejar ter começado hoje.</p>
+            <a class="btn wide" href="#comprar">Sim, quero garantir meu kit por R$ 27</a>
+            <div class="seals"><span>Pagamento único</span><span>Acesso vitalício</span><span>Arquivos digitais (ZIP)</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12. FAQ ============ -->
+    <section class="faq-sec">
+      <div class="wrap">
+        <h2>Perguntas frequentes</h2>
+        <p class="faq-sub">Tudo o que você precisa saber antes de garantir o seu kit.</p>
+        <div class="faq">
+          <details>
+            <summary><span class="num">1</span><span class="q">Preciso ter Excel?</span></summary>
+            <p>Não precisa do Excel pago. As planilhas abrem no Excel, no Google Sheets (gratuito) e em aplicativos equivalentes. As fórmulas já vêm prontas — você só preenche as células editáveis, marcadas em tom quente com borda dourada.</p>
+          </details>
+          <details>
+            <summary><span class="num">2</span><span class="q">Serve para a minha profissão?</span></summary>
+            <p>Se você é vendedor e atende pelo WhatsApp, serve. O kit foi pensado para qualquer vendedor — corretor de imóveis, vendedor de veículos, plano de saúde, estética, consultoria e prestação de serviços. Cada ferramenta traz exemplo de corretor e de outra profissão, e os textos são modelos para você adaptar com suas palavras.</p>
+          </details>
+          <details>
+            <summary><span class="num">3</span><span class="q">É um curso ou um sistema?</span></summary>
+            <p>Nenhum dos dois. São planilhas e modelos de documentos prontos para usar, com exemplos preenchidos. Não tem aula em vídeo, não tem login e não tem mensalidade: você baixa os arquivos e eles são seus.</p>
+          </details>
+          <details>
+            <summary><span class="num">4</span><span class="q">Os contratos substituem um advogado?</span></summary>
+            <p>Não. São modelos exemplificativos, com espaços sinalizados para preencher, que ajudam a formalizar o atendimento. Casos com sinal, exclusividade ou multa merecem revisão de um advogado antes de assinar.</p>
+          </details>
+          <details>
+            <summary><span class="num">5</span><span class="q">Por quanto tempo tenho acesso?</span></summary>
+            <p>Acesso vitalício aos arquivos do kit, sem mensalidade. Você paga uma única vez (R$ 27 nesta oferta especial), baixa os arquivos e eles são seus para sempre, para usar quando quiser.</p>
+          </details>
+          <details>
+            <summary><span class="num">6</span><span class="q">Como recebo os arquivos?</span></summary>
+            <p>Em arquivos digitais: um ZIP com os 5 micro packs em planilhas separadas, o Word dos contratos e o guia “Comece aqui”. Você baixa, descompacta e já pode abrir e preencher.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RODAPÉ ============ -->
+    <footer>
+      <div class="wrap">
+        <p class="brand">Kit do Vendedor</p>
+        <p class="disc">Este kit organiza sua rotina de vendas com planilhas e modelos prontos. Ele não promete venda, não garante resultado financeiro e não tem relação com aprovação de financiamento ou de qualquer outra análise de crédito — isso depende de cada caso e de quem analisa. Os contratos são modelos exemplificativos e não substituem a revisão de um advogado.</p>
+        <p>© 2026 · Produto digital — planilhas e documentos editáveis · Pagamento único · Acesso vitalício</p>
+      </div>
+    </footer>
+
+    <!-- ============ CTA FIXO ============ -->
+    <div class="sticky-cta" id="stickyCta">
+      <div class="txt">
+        <small>Oferta especial · Acesso vitalício</small>
+        <s>R$ 173</s><strong>R$ 27</strong>
+      </div>
+      <a class="btn" href="#comprar">Garantir agora</a>
+    </div>
+
+    <script>
+      (function () {
+        var bar = document.getElementById('stickyCta');
+        function onScroll() {
+          if (window.scrollY > 480) { bar.classList.add('show'); }
+          else { bar.classList.remove('show'); }
+        }
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+      })();
+    </script>
+  </body>
+</html>
